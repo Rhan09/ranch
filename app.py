@@ -10,8 +10,8 @@ st.write("Hello how are you!")
 st.title(" RANCH Developer Hub")
 st.subheader("Learn • Build • Create")
 st.header("Rhanch Mher D. Layno")
-st.markdown("lets gooo")
-st.subheader("yes this mine")
+st.markdown("lets make it Big")
+st.subheader("lets make your dream come true")
 
 # ==============================
 # NEW FEATURES (ADDED ONLY)
