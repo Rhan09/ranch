@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.sidebar.image("james.jpg", width=150)
+st.sidebar.image("ranch", width=150)
 
 st.sidebar.title("James Rafael A. Serdoncillo")
 st.sidebar.write("Student Developer")
